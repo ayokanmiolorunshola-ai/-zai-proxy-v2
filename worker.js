@@ -9,3 +9,4 @@ const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
     messages: [{ role: "user", content: prompt }]
   })
 });
+
